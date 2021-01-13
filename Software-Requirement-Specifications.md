@@ -1,10 +1,10 @@
-*Team Members:
-Wesley Guo
-Shawn Li
-Kevin Zhou*
+***Team Members:<br>**
+**Wesley Guo<br>**
+**Shawn Li<br>**
+**Kevin Zhou<br>***
 
-*Instructor: Dr. Jacques Carette
-Course: COMPSCI 4ZP6*
+***Instructor: Dr. Jacques Carette<br>**
+**Course: COMPSCI 4ZP6*<br>**
 
 # 1 Introduction
 
