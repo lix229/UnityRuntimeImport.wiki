@@ -1,3 +1,11 @@
+*Team Members:
+Wesley Guo
+Shawn Li
+Kevin Zhou*
+
+*Instructor: Dr. Jacques Carette
+Course: COMPSCI 4ZP6*
+
 # 1 Introduction
 
 ## 1.1 Document Purpose
@@ -293,7 +301,7 @@ Since it is being developed as a course project, there are no enterprise constra
 ## 3.4 Functional Requirements
 
 |   ID: FR-01   |                                                                                 Type: Functional                                                                                |
-|:-------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Description   | Users should be able to preview their animation object in 3D View.                                                                                                              |
 | Rationale     | To provide a straight-forward experience on the detail appearance of the animation object, users must have the ability to look at their chosen model with specified animations. |
 | Fit Criterion | Users should be able to see the live render object in details.                                                                                                                  |
@@ -302,7 +310,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-02   |                                                                           Type: Functional                                                                          |
-|:-------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Description   | Users should be able to move the object in all different angles during the preview.                                                                                 |
 | Rationale     | To provide a straight-forward experience on the detail appearance of the animation object, users must have the ability to look at their chosen model in all angles. |
 | Fit Criterion | Users should be able to see the live render object in all different angles.                                                                                         |
@@ -311,7 +319,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-03   |                                                          Type: Functional                                                         |
-|:-------------:|---------------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:---------------------------------------------------------------------------------------------------------------------------------:|
 | Description   | Users should be able to zoom in and out the object without any quality loss.                                                      |
 | Rationale     | In order to see the detail appearance of the animation object, users must have the ability to zoom in and out their chosen model. |
 | Fit Criterion | Users should be able to zoom in and out the object with mouse or keyboard.                                                        |
@@ -320,7 +328,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-04   |                                                            Type: Functional                                                            |
-|:-------------:|--------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|
 | Description   | Users should be able to play and pause the animation.                                                                                  |
 | Rationale     | The animation contains many frames and pause the animation playback in any time is crucial to check out a single moment of the object. |
 | Fit Criterion | Users should be able to pause the animation with mouse or keyboard.                                                                    |
@@ -329,7 +337,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-05   |                                                Type: Functional                                               |
-|:-------------:|-------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------------------------:|
 | Description   | Users should be able to change the playback speed of the animation.                                           |
 | Rationale     | The animation playback speed may defaults too high, which results in hard to catch the details of the object. |
 | Fit Criterion | Users should be able to change the animation playback speed with mouse or keyboard.                           |
@@ -338,7 +346,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-06   |                               Type: Functional                               |
-|:-------------:|----------------------------------------------------------------------------|
+|:-------------:|:----------------------------------------------------------------------------:|
 | Description   | Users should be able to modify the frames(add/delete) of the animation.         |
 | Rationale     | The animation can be easily improved by adding or dropping frames.           |
 | Fit Criterion | Users should be able to add or delete a single frame with mouse or keyboard. |
@@ -347,7 +355,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-07   |                                      Type: Functional                                     |
-|:-------------:|-----------------------------------------------------------------------------------------|
+|:-------------:|:-----------------------------------------------------------------------------------------:|
 | Description   | Users should be able to load the animation file(plain text, xml, json) for preview and edit. |
 | Rationale     | The animation plain text file specifies the animation options in details.                 |
 | Fit Criterion | Users should be able to choose the file and import with mouse or keyboard.                |
@@ -356,7 +364,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-08   |                                       Type: Functional                                      |
-|:-------------:|-------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------:|
 | Description   | Users should be able to modify the animation file(plain text, xml, json) for preview and edit. |
 | Rationale     | The variable of animation plain text file can be adjust for getting different animations.   |
 | Fit Criterion | Users should be able to modify the file while making adjustments with mouse or keyboard.    |
@@ -365,7 +373,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-09   |                                                        Type: Functional                                                       |
-|:-------------:|-----------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-----------------------------------------------------------------------------------------------------------------------------:|
 | Description   | Users should able to export(save) the animation file(plain text, xml, json) for runtime import or making further adjustments. |
 | Rationale     | The animation plain text file can be exported after adjustments or runtime import.                                            |
 | Fit Criterion | Users should be able to export(save) the file after making adjustments with mouse or keyboard.                                |
@@ -374,7 +382,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-10   |                                                                        Type: Functional                                                                       |
-|:-------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Description   | Users should able to runtime import the object with specified animation file(plain text, xml, json) into a Unity project.                                     |
 | Rationale     | The main feature and purpose of building this application is to runtime import animation objects into existing Unity project without any use of Unity Editor. |
 | Fit Criterion | Users should be able to runtime import the animation without any use of Unity Editor.                                                                         |
@@ -383,7 +391,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: FR-11   |                                                                        Type: Functional                                                                       |
-|:-------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Description   | The runtime import module should take the animation file(plain text, xml, json) and runtime import into the Unity project                                     |
 | Rationale     | The main feature and purpose of building this application is to runtime import animation objects into existing Unity project without any use of Unity Editor. |
 | Fit Criterion | Users should be able to runtime import the animation without any use of Unity Editor.                                                                         |
@@ -395,7 +403,7 @@ Since it is being developed as a course project, there are no enterprise constra
 ### 3.5.1 Usability (Ease of Use)
 
 |   ID: NFR-01  |                                               Type: Non-Functional                                              |
-|:-------------:|---------------------------------------------------------------------------------------------------------------|
+|:-------------:|:---------------------------------------------------------------------------------------------------------------:|
 | Description   | Users must be able to learn the Preview & Edit interface in a short amount of time without any trouble         |
 | Rationale     | The design of the interface should follow a logic and with great simplicity to bring a better User experiences. |
 | Fit Criterion | Users successfully use the Preview & Edit tool to play and modify the animation file.                           |
@@ -404,7 +412,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: NFR-02  |                                                 Type: Non-Functional                                                |
-|:-------------:|-------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------------------------------:|
 | Description   | Users must be able to operate the interface with basic input device(mouse, keyboard)                                |
 | Rationale     | The interface should be designed to operate without additional cost for the users.                                  |
 | Fit Criterion | Users successfully use keyboard and mouse to operate the Preview & Edit tool to play and modify the animation file. |
@@ -414,7 +422,7 @@ Since it is being developed as a course project, there are no enterprise constra
 ### 3.5.2 Reliability and Availability
 
 |   ID: NFR-03  |                                     Type: Non-Functional                                     |
-|:-------------:|--------------------------------------------------------------------------------------------|
+|:-------------:|:--------------------------------------------------------------------------------------------:|
 | Description   | The language of the interface should be in English and the options are described clearly     |
 | Rationale     | The interface should be designed to operate without additional learning curve for the users. |
 | Fit Criterion | Users successfully recognize and understand the interface and use it without confusions.     |
@@ -423,7 +431,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: NFR-04  |                                                  Type: Non-Functional                                                 |
-|:-------------:|---------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:---------------------------------------------------------------------------------------------------------------------:|
 | Description   | The basic functionality should be working fine for most of the time.                                                  |
 | Rationale     | The preview & edit as well as the import module should perform stable enough that rarely cause the computer to crash. |
 | Fit Criterion | The program works well for users most of the time.                                                                    |
@@ -432,7 +440,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: NFR-05  |                                  Type: Non-Functional                                 |
-|:-------------:|-------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------:|
 | Description   | The I/O of the program should only happens when the user load or save the file.       |
 | Rationale     | The risk of crashing the local file of users should be minimal.                       |
 | Fit Criterion | The program reads the file to the memory instead of keep loading from the local disk. |
@@ -441,7 +449,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: NFR-06  |                                                 Type: Non-Functional                                                 |
-|:-------------:|--------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:--------------------------------------------------------------------------------------------------------------------:|
 | Description   | The Preview & Edit module should be supported on a browser with chromium kernel.                                     |
 | Rationale     | The module is coded with html and Javascript, with the testing browser of Google Chrome and Microsoft Edge Chromium. |
 | Fit Criterion | The module guarantees to run well with browsers with chromium kernel on different platform.                          |
@@ -450,7 +458,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: NFR-07  |                                                    Type: Non-Functional                                                   |
-|:-------------:|-------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-------------------------------------------------------------------------------------------------------------------------:|
 | Description   | The runtime import should be working without Unity Editor.                                                                |
 | Rationale     | This is the motivation and main purpose of this project -- runtime import animation objects into existing Unity projects. |
 | Fit Criterion | The module guarantees to run without opening the Unity editor.                                                            |
@@ -459,7 +467,7 @@ Since it is being developed as a course project, there are no enterprise constra
 ### 3.5.3 Legal & Security
 
 |   ID: NFR-08  |                         Type: Non-Functional                         |
-|:-------------:|--------------------------------------------------------------------|
+|:-------------:|:--------------------------------------------------------------------:|
 | Description   | The whole program should not discriminate against any culture.       |
 | Rationale     | Team 404 does not and strongly against any cultural discriminations. |
 | Fit Criterion | The use of the program should be in a proper way.                    |
@@ -468,7 +476,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: NFR-09  |                                                      Type: Non-Functional                                                     |
-|:-------------:|-----------------------------------------------------------------------------------------------------------------------------|
+|:-------------:|:-----------------------------------------------------------------------------------------------------------------------------:|
 | Description   | The program will not ask or collect any user data.                                                                            |
 | Rationale     | For the security and privacy, every application should inform the users why and how they would collect data before the usage. |
 | Fit Criterion | The program does not collect any user data. The only I/O is for importing/exporting animation file.                           |
@@ -478,7 +486,7 @@ Since it is being developed as a course project, there are no enterprise constra
 <br>
 
 |   ID: NFR-10  |                                        Type: Non-Functional                                        |
-|:-------------:|--------------------------------------------------------------------------------------------------|
+|:-------------:|:--------------------------------------------------------------------------------------------------:|
 | Description   | The project must obey and follows the development outline and schedule of the COMPSCI 4ZP6 course. |
 | Rationale     | The capstone project is developed as coursework for COMPSCI 4ZP6.                                  |
 | Fit Criterion | The project obeys and follows the course outline and guidance of COMPSCI 4ZP6 and Dr. Carette.     |
@@ -486,7 +494,7 @@ Since it is being developed as a course project, there are no enterprise constra
 
 ### 3.5.4 Performance
 |   ID: NFR-11  |                                            Type: Non-Functional                                            |
-|:-------------:|----------------------------------------------------------------------------------------------------------|
+|:-------------:|:----------------------------------------------------------------------------------------------------------:|
 | Description   | The preview and import feature should run efficiently and able to perform well on average modern hardware. |
 | Rationale     | The runtime render and import is hardware consuming if implemented in a bad way.                           |
 | Fit Criterion | The program runs and perform all the tasks even on a low-end computer.                                     |
@@ -503,3 +511,18 @@ The project will no longer be kept maintaining after the end of the course as fo
 ## 3.7 Project Schedule
 
 The development and deadline will follow the course arrangement and schedule.
+
+| Tasks                               | Deadline  |
+|-------------------------------------|-----------|
+| Problem Statement                   | 2-Oct-20  |
+| Minutes 1                           | 11-Oct-20 |
+| Software Requirement Specifications | 19-Oct-20 |
+| Prototype 1                         | 30-Oct-20 |
+| Minutes 2                           | 30-Oct-20 |
+| Minutes 3                           | 13-Nov-20 |
+| Design Document                     | 18-Nov-20 |
+| Minutes 4                           | 27-Nov-20 |
+| Minutes 5                           | 11-Dec-20 |
+| Prototype 2                         | 13-Jan-21 |
+| Internal Testing                    | 5-Feb-21  |
+| Testable Artifact                   | 22-Feb-21 |
