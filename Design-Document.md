@@ -37,6 +37,8 @@ The application is mainly controlled via mouse as well as some keyboard shortcut
 
 The application has the ability to preview, edit and import animation content with the format of Autodesk FBX (ref. [SRS](https://github.com/lix229/UnityRuntimeImport/wiki/Software-Requirement-Specifications#313-software-interfaces)  “The product would allow ~~FBX~~ files to be imported and exported. The product can modify the attributes of ~~FBX~~ files. ~~The FBX files can be imported into the Artspark.~~”) . After the adjustment, we are expanding the compatibility of the application to support other Unity projects with particular version numbers.
 
+Also, we decided to go with using our own animation format(plaintext) due to the lack of accessibility of the proprietary format(FBX), and we managed to achieve better results with our own animation format, which is much easy to understand and for perform certain adjustments.
+
 ### Performance
 
 Previously, we stated that the performance is not a thing to concern for using the application since it is one of the main benefits of it instead of using Unity Editor. We encountered performance issues while performing certain tasks (adjusting light effects can cause a short glitch and a drop of frame rates) even on a machine with high performance CPU and GPU. While optimizing the performance of the application in certain tasks, we raised the recommended hardware to Core i5 with a discrete GPU for using the application in order to achieve a high level of user experiences. (ref. [SRS](https://github.com/lix229/UnityRuntimeImport/wiki/Software-Requirement-Specifications#23-product-constraints)  “For importing, it is able to process on any modern PC/Laptop running 6-Gen Intel Core i3 or better, with a RAM usage based on the animation project.”)
@@ -47,6 +49,14 @@ The SRS states that the application can be opened by running the main.exe inside
 
 ## 3. Unlikely Changes & Rationale
 Below is a list of things that are basically imposed on the externally that they will not change in the future basically.
+
+### Interface Design Goals
+
+Previously we specifically stated that our interface design will follow the rules of simplicity and functionality. i.e. the user interface of the application should not cause a huge learning curve and brings complication to users. The buttons should be well laid out and the text should be understood by users with no issue at all. The size of the texts and buttons should also suitable and the UI should be responsive and act differently on different kinds of devices. (Ref. [SRS](https://github.com/lix229/UnityRuntimeImport/wiki/Software-Requirement-Specifications#351-usability-ease-of-use), The design of the interface should follow a logic and with great simplicity to bring a better User experiences.)
+
+### Input Devices
+We will keep the way of interaction of the interface with keyboard and mouse, even though touchscreen is also supported for some tasks.(Ref. [SRS](https://github.com/lix229/UnityRuntimeImport/wiki/Software-Requirement-Specifications#351-usability-ease-of-use), Users must be able to operate the interface with basic input device(mouse, keyboard))
+
 
 ### Product Functions
     
@@ -101,49 +111,49 @@ The project is divided into 2 parts, the modules included are listed below respe
 
 ### 1. A standalone application that allows the user to edit, preview, and save animations.
 
-- Read File
+- Read File(FR-07)
 
-	The module takes a string path, a file type, and an optional format version as arguments, and reads the target file specified with the path provided into meshes of data, then processes these data for further use. The process of reading the file, and the temporary data generated while processing the data are only available locally.
+	The module takes a string path, a file type, and an optional format version as arguments, and reads the target file specified with the path provided into meshes of data, then processes these data for further use. The process of reading the file, and the temporary data generated while processing the data are only available locally. The secret of this module is to validate and protect the local files from getting modified while processing I/O.
 
-- Write File
+- Write File(FR-09)
 
-	The module takes an optional file path as argument, then processes the data currently loaded, and writes the data into the file specified by path. The module will automatically generate a backup file specified by ${path}.bk as raw data before attempting to process the data to avoid possible data corruption. If the specified path already exists, the module will rename the output file to avoid potential data overwrite.
+	The module takes an optional file path as argument, then processes the data currently loaded, and writes the data into the file specified by path. The module will automatically generate a backup file specified by ${path}.bk as raw data before attempting to process the data to avoid possible data corruption. If the specified path already exists, the module will rename the output file to avoid potential data overwrite. The secret of this module is to validate and protect the local files from getting modified while processing I/O.
 
-- Operation Log
+- Operation Log(FR-09)
 
-	The module logs the last n* operations as a JSON file.
+	The module logs the last n* operations as a JSON file for further traceback if something is wrong.
 
-- Backup restore
+- Backup restore(NFR-03)
 
 	The module takes a string file path to a backup file (.bk) as argument, and attempts to load the file into memory as restoration. This happens automatically if the last entry in the operation log is a faulty exit.
 
-- Live Animation renderer
+- Live Animation renderer(FR-01)
 
 	This module is an embedded JavaScript module for rendering the loaded animation in real time. The module will be reloaded if a change is made to the animation, thus the cache in memory will be cleaned. This boosts performance, and avoids potential data alias and re-introduction in the process.
 
-- Animation Editor
+- Animation Editor(FR-08)
 
 	The module reads the data in memory, and reports back to it if some data is changed. Every update attempt is set to trigger the update of the live animation renderer module.
 
-- User interface
+- User interface(NFR-01)
 
 	The module creates a graphic user interface to allow user interaction and inputs to control other modules listed. Elements connected by this module are completely modular so they can be easily swapped or updated.
 
 ### 2. A Unity extension to be compiled into an existing Unity project
 
-- Unity Runtime File Loader
+- Unity Runtime File Loader(FR-10)
 
-	The module when built, allows a Unity project to recursively read files specified by a string path, and returns data contained if the files are eligible for animation import. Data is only loaded into memory when demanded, and is restricted in local memory to avoid corrupting the rest of the project assets. The loader does not permanently change the existing project, and the files loaded are hot swappable as it will refresh the file list on activation.
+	The module when built, allows a Unity project to recursively read files specified by a string path, and returns data contained if the files are eligible for animation import. Data is only loaded into memory when demanded, and is restricted in local memory to avoid corrupting the rest of the project assets. The loader does not permanently change the existing project, and the files loaded are hot swappable as it will refresh the file list on activation. 
 
-- Unity Runtime Animation Importer
+- Unity Runtime Animation Importer(FR-10, 11)
 
 	This module, when built in, allows a Unity project to render additional models and animations given data imported by runtime file loader. The rendered assets will stay in memory until the process is terminated. The shaders used in this process are generated by Unity Engine, this module serves as an interface to allow the Unity Engine to “see” these new data.
 
-- Unity Compatibility module
+- Unity Compatibility module(FR-10, 11)
 
 	The compatibility module is a Unity plugin packaging the other 2 modules. This module provides an API for the Unity project developer to take advantage of runtime importing in a way that suits their project, thus it only provides barebone functionalities of allowing runtime importing to happen, the choice of how this is implemented is up to the project developer. As this is a Unity plugin, it needs to be compiled into the project before use, however, this module does not communicate with the rest of the project directly, thus omitting any potential compatibility issues.
 
-- Activity Log
+- Activity Log(FR-09)
 
 	The module is to keep a log of past n* activities in the background when the runtime import is happening, and is also expected to handle errors elegantly. If an error occurred, this module will keep a copy of the error message and abort the current importing procedure, so it can be further looked at in the future.
 
@@ -151,13 +161,12 @@ The project is divided into 2 parts, the modules included are listed below respe
 ## Changes
 
 -   The preview module was originally implemented with OpenGL, but later changed to JavaScript due to compatibility issues with legacy OpenGL libraries, and performance issues caused by regularly reloading animations in runtime.
-    
 
-  
+    [Update] The current implementation of the preview & edit takes advantages of *three.js* for runtime rendering objects for previewing. We are still working on the edit portion to make the renderer adapt with adjustments of animation.
+
 
 -   There was originally planned to be an export module to allow users to directly export an edited animation into the target Unity project. This was canceled, and the project was split into 2 separate parts, as the runtime import part of the project requires some extent of modification of the original Unity project, hence rendering the “direct export” idea impractical. Thus we choose to leave this choice open to the Unity project developer.
-    
-
+ 
   
 
 -   ~~The animation format we had in mind is FBX, a format owned by AutoDesk, as it is the mainstream animation format for Unity projects. As the development progresses, we later learn that a significant proportion of the Artspark users are using GLB format, thus the addition of multi-format support but be made.~~
@@ -188,8 +197,6 @@ The project is divided into 2 parts, the modules included are listed below respe
 -   In the preview module, some parameters of the preview environment are added so the animation can be better inspected in an environment that is similar to the one they are intended to be used in. This is imported because due to the nature of Unity shaders, additional models and animations do not necessarily play nicely with existing scenes.
     
 
-  
-
 -   Newly loaded models are now default to Rigidbody with collision and visibility enabled, as in testing the models will often not show up at all.
 
 ## Dependency & Relationship
@@ -197,18 +204,14 @@ The project is divided into 2 parts, the modules included are listed below respe
 Relationship between the modules:
     
 
-  
-
 -   The runtime animation importer can be separated by two parts: one of which is a web app that provides GUI front-end for users to interact with(the right part of the diagram), and an integrated Unity extension for handling the import feature(the left part of the diagram).
     
-
-  
 
 -   The front-end includes a live animation renderer and an editor for displaying and previewing the animation for users. The renderer takes the animation file specified by users, renders the animation file and plays the animation at the run-time. Users can choose between either saving (overwrite) their animation files or specify an existing Unity project and import the animation content into the project.
     
 
-  
 
 -   If users choose to import the animation into a Unity project, the saved animation file will be taken by the Unity Runtime File Loader. The loaded animation content will be passed to the Unity Runtime Animation importer for processing the import. After that, the Unity Compatibility Module will check if there are any compilation errors or warnings.
+
 
 ![Dependency Diagram](https://github.com/lix229/UnityRuntimeImport/blob/master/Preview_Edit/Dependency%20Diagram.png)
