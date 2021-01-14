@@ -526,3 +526,18 @@ The development and deadline will follow the course arrangement and schedule.
 | Prototype 2                         | 13-Jan-21 |
 | Internal Testing                    | 5-Feb-21  |
 | Testable Artifact                   | 22-Feb-21 |
+
+# 4. Validation & Verification
+We will test the functionality of the program by the following parameters and conditions.
+
+| Functional   Requirement | Test Case                                                                                                                                                                                                     |
+|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FR-01                    | Run the Preview & Edit module, check if the model is loaded in real   time.                                                                                                                                   |
+| FR-02                    | Use the mouse to drag the object, check if the object is moving along   with the mouse movement.                                                                                                              |
+| FR-03                    | Scroll the mouse wheel in both directions, check if the object is zoomed   in or out accordingly.                                                                                                             |
+| FR-04                    | Deselect the animation on the menu, check if the playback is paused and   the object is not moving.                                                                                                           |
+| FR-05                    | Drag the scrollbar to see if the playback changes accordingly.                                                                                                                                                |
+| FR-06                    | Pause on a single frame and click "Remove Current Frame", check   if the frame was dropped after then.                                                                                                        |
+| FR-07                    | Choose a proper animation plaintext file and load the file, check if the   animation is updated along with the animation file.                                                                                |
+| FR-08                    | Make some adjustment to the animation after loading the animation file   into the preview & edit, then export the file and save it locally.   Compare the file with its origin and see if the change is made. |
+| FR-10                    | Open the runtime importer along with the Unity project, execute the   runtime importer with the selected animation file and see if the object was   appeared/changed inside the Unity project.                |
