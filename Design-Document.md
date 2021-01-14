@@ -210,3 +210,5 @@ Relationship between the modules:
   
 
 -   If users choose to import the animation into a Unity project, the saved animation file will be taken by the Unity Runtime File Loader. The loaded animation content will be passed to the Unity Runtime Animation importer for processing the import. After that, the Unity Compatibility Module will check if there are any compilation errors or warnings.
+
+![Dependency Diagram](https://github.com/lix229/UnityRuntimeImport/blob/master/Preview_Edit/Dependency%20Diagram.png)
