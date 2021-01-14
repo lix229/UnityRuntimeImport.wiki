@@ -16,8 +16,29 @@ The project is divided into 2 parts, the modules included are listed below respe
 
 Users are able to import the animation plaintext file into the preview & edit module to apply specific animations to the object and play the animation with different options. Then, they can either export the modified animation file to their local machine or import into the Unity project via the runtime importer.
 ## Roadmap
+The brief description, usage and current development of our project are written on the readme at the project's [Github repo](https://github.com/lix229/UnityRuntimeImport/blob/master/README.md). 
+For the runtime import, a custom animation controller is needed for loading a specific animation file to interpret via `LoadAnim.cs`. The controller calls an update method at each frame to update all the states of objects managed by the controller. In Unity, simply drag the animation object above the object you want to animate to apply the animation. Comments are made inside the C# scripts.
+
+The preview & edit tool takes advantages of [_three.js_](https://github.com/mrdoob/three.js/), [GLTFLoader.js](https://github.com/mrdoob/three.js/blob/master/examples/js/loaders/GLTFLoader.js) and [OrbitControls.js](https://github.com/mrdoob/three.js/blob/master/examples/js/controls/OrbitControls.js) library for runtime rendering objects for previewing and moving around. We are still working on the edit portion to make the renderer adapt with adjustments of animation. The demo model inside the directory(scene.gltf) is based on ["(FREE) 1972 Datsun 240k GT" ](https://sketchfab.com/3d-models/free-1972-datsun-240k-gt-b2303a552b444e5b8637fdf5169b41cb) by [Karol Miklas](https://sketchfab.com/karolmiklas) licensed under [CC-BY-SA-4.0](http://creativecommons.org/licenses/by-sa/4.0/))The current state of the tool still needs further steps to run properly, and it looks like this:
+
+![Previre & Edit UI](https://github.com/lix229/UnityRuntimeImport/blob/master/Preview_Edit/Preview.png)
+
 
 ## Directory summaries
+
+### Preview_Edit
+
+| Directory/Files  | Summary                                                             |
+|------------------|---------------------------------------------------------------------|
+| assets           | Some logos for UI                                                   |
+| css              | Contains css files for UI styling                                   |
+| GLTFLoader.js    | External loader for loading glTf objects                            |
+| index.html       | Homepage of the Preview & Edit                                      |
+| license.txt      | glTf Model licence                                                  |
+| OrbitControls.js | External library for controlling the movement of the model          |
+| scene.bin        | Demo model                                                          |
+| scene.gltf       | Demo model                                                          |
+| three.min.js     | External library for the 3d object rendering inside a web interface |
 
 ### Assets
 
