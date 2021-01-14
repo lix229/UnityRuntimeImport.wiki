@@ -63,81 +63,14 @@ The preview & edit tool takes advantages of [_three.js_](https://github.com/mrdo
 | /Assets/Wall.mat                            | Files that tells Unity how shader/texture loads                                              |
 | /Assets/Wall.mat.meta                       | Unity stores settings and information in meta files                                          |
 
-### Library
+### Scripts
 
-| Directory                                | Summary |
-|------------------------------------------|---------|
-| AnnotationManager                        |         |
-| APIUpdater                               |         |
-| ArtifactDB                               |         |
-| ArtifactDB-lock                          |         |
-| Artifacts                                |         |
-| AssetImportState                         |         |
-| BuildPlayer.prefs                        |         |
-| BuildSettings.asset                      |         |
-| CurrentLayout-default.dwlt               |         |
-| EditorInstance.json                      |         |
-| EditorOnlyScriptingSettings.json         |         |
-| EditorSnapSettings.asset                 |         |
-| EditorUserBuildSettings.asset            |         |
-| EditorUserSettings.asset                 |         |
-| expandedItems                            |         |
-| files.txt                                |         |
-| InspectorExpandedItems.asset             |         |
-| LastSceneManagerSetup.txt                |         |
-| LibraryFormatVersion.txt                 |         |
-| MonoManager.asset                        |         |
-| PackageCache                             |         |
-| SceneVisibilityState.asset               |         |
-| ScriptAssemblies                         |         |
-| ScriptMapper                             |         |
-| ShaderCache                              |         |
-| ShaderCache.db                           |         |
-| shadercompiler-UnityShaderCompiler0.log  |         |
-| shadercompiler-UnityShaderCompiler1.log  |         |
-| shadercompiler-UnityShaderCompiler10.log |         |
-| shadercompiler-UnityShaderCompiler11.log |         |
-| shadercompiler-UnityShaderCompiler12.log |         |
-| shadercompiler-UnityShaderCompiler13.log |         |
-| shadercompiler-UnityShaderCompiler14.log |         |
-| shadercompiler-UnityShaderCompiler2.log  |         |
-| shadercompiler-UnityShaderCompiler3.log  |         |
-| shadercompiler-UnityShaderCompiler4.log  |         |
-| shadercompiler-UnityShaderCompiler5.log  |         |
-| shadercompiler-UnityShaderCompiler6.log  |         |
-| shadercompiler-UnityShaderCompiler7.log  |         |
-| shadercompiler-UnityShaderCompiler8.log  |         |
-| shadercompiler-UnityShaderCompiler9.log  |         |
-| SourceAssetDB                            |         |
-| SourceAssetDB-lock                       |         |
-| SpriteAtlasDatabase.asset                |         |
-| StateCache                               |         |
-| Style.catalog                            |         |
+| Directory       | Summary                                              |
+|-----------------|------------------------------------------------------|
+| AnimationObj.cs | Loading the animation details with the controller.   |
+| LoadAnim.cs     | Parse and apply the animation to the selected object |
 
 ### Logs
 The log file contains every actions and executions of the runtime importer.
 
-### ProjectSettings
-
-| Directory                  | Summary |
-|----------------------------|---------|
-| AudioManager.asset         |         |
-| ClusterInputManager.asset  |         |
-| DynamicsManager.asset      |         |
-| EditorBuildSettings.asset  |         |
-| EditorSettings.asset       |         |
-| files.txt                  |         |
-| GraphicsSettings.asset     |         |
-| InputManager.asset         |         |
-| NavMeshAreas.asset         |         |
-| Physics2DSettings.asset    |         |
-| PresetManager.asset        |         |
-| ProjectSettings.asset      |         |
-| ProjectVersion.txt         |         |
-| QualitySettings.asset      |         |
-| TagManager.asset           |         |
-| TimeManager.asset          |         |
-| UnityConnectSettings.asset |         |
-| VFXManager.asset           |         |
-| XRSettings.asset           |         |
 
