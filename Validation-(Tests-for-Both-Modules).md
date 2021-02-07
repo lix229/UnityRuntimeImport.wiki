@@ -17,7 +17,7 @@ The test cases are listed in tables below with descriptions for convenience. Any
 
 Since the functions inside this module  are related to the animation file(SampleAnim.txt) with its own format, all the test cases for functions in this module are made by the module taking different animation files and see if the applied animation matches expectations.
 
-In order to perform the tests, simply import the animation files under the `Test/` directory to the sample project. Or, overwrite the content of the `SampleAnim.txt` inside the sample project folder(`SampleProject/Assets/StreamingAssets/SampleAnim.txt`), and the animation of the object will changed after saving `SampleAnim.txt`.
+In order to perform the tests, simply import the animation files under the `TestCases/` directory to the sample project. Or, overwrite the content of the `SampleAnim.txt` inside the sample project folder(`SampleProject/Assets/StreamingAssets/SampleAnim.txt`), and the animation of the object will changed after saving `SampleAnim.txt`.
 
 Below is a table with corresponding test cases, Related Functional Requirements as well as the Expected and actual output of the test cases.
 
