@@ -9,7 +9,7 @@
 # 1 Document Purpose
 
 
-This document provides a detailed overview of test cases for both Runtime Import module as well as the Preview & Edit module of the Unity Runtime Animation Importer, which is a capstone project of us ---- Team 404, 4th year Computer Science students at McMaster University.
+This document provides a detailed overview of test cases for both Runtime Import module as well as the Animation Editor of the Unity Runtime Animation Importer, which is a capstone project of us ---- Team 404, 4th year Computer Science students at McMaster University.
 
 The test cases are listed in tables below with descriptions for convenience. Any files that needed to perform the test will be pushed onto this GitHub repo.
 
@@ -51,9 +51,9 @@ Below is a table with corresponding test cases, Related Functional Requirements 
 *Figure 2 - Animation of SampleAnim_WithNegVal*
 
 
-## Testing for Preview & Edit Module
+## Testing for Animation Editor
 
-The Preview & Edit module is a useful tool and also the 'front-end' of our project, which provides an interface that allows users to easily customize their own animations with different options.
+The Animation Editor is a useful tool and also the 'front-end' of our project, which provides an interface that allows users to easily customize their own animations with different options.
 
 The testing for this module is to interact with the interface and perform certain tasks to see if the desired changes is made to the animation file after exporting the animation file. (e.g. Adding or deleting frames results in adding or removing a line of code from the animation file).
 
