@@ -6,13 +6,14 @@
 ***Instructor: Dr. Jacques Carette<br>**
 **Course: COMPSCI 4ZP6*<br>**
 
-# 1 Document Purpose
+# Document Purpose
 
 
 This document provides a detailed overview and steps for perform the test and way of interaction for both Runtime Import module as well as the Animation Editor module of the Unity Runtime Animation Importer, which is a capstone project of us ---- Team 404, 4th year Computer Science students at McMaster University.
 
 The test will be divided by two sections with step-by-step procedure for testing the project. Test cases that needed to perform the test(sample animation project & animation files) will be pushed onto this GitHub repo under the `TestCases` Directory.
 
+*Note: The test methods provided below has been tested by us and should work fine if all the steps are followed. Still, just in case for facing any issues during the testing, please create an issue on the project repo, and we will keep tracking the issue page for bugs or fatal errors.*
 # 1 Test Procedure for the Runtime Importer
 
 ## 1.1 Download and Install Unity Hub 
