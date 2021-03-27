@@ -67,6 +67,10 @@ All the test cases are made specifically with different animation content with s
 
 The tests pass if the animation is applied correctly onto the object, and you can definitely tell by applying different animation files onto the object as described above.
 
+<br>
+
+***Warning:** Since the `BoxColliders` does NOT support negative values in scale or size, Unity will force the value to be positive if it occurs in the animation file, and by doing so might results in unexpected animation and collision geometry. (e.g. If an animation file contains `1,Default,1000,0,10,10,0,180,180,180,3,3,-10` while attaching it to `BoxColliders`, it results in unexpected collision geometry[Reported by [Mike Tee](https://github.com/teemh)].)*
+
 # 2 Test Procedure for the Animation Editor
 
 The animation editor acts as a preview & edit tool for the animation files. Users are able to see how the animation performs and edit the animation much easier with the graphical user interface rather than editing the animation file with a text editor.
