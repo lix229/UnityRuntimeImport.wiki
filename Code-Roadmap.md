@@ -11,8 +11,8 @@ The purpose of this document is to teach other developer’s about our project h
 ## Design Overview
 The project is divided into 2 parts, the modules included are listed below respectively.
 
-1. A standalone application that allows the user to edit, preview, and save animations.
-2. A Unity extension to be compiled into an existing Unity project
+1. An animation editor that allows the user to edit, preview, and save animations.
+2. A series of C# scripts that are to be compiled into an existing Unity project to achieve runtime animation import with a specific animation format which has a similar data structure to a CSV file.
 
 Users are able to import the animation plaintext file into the preview & edit module to apply specific animations to the object and play the animation with different options. Then, they can either export the modified animation file to their local machine or import into the Unity project via the runtime importer.
 ## Roadmap
